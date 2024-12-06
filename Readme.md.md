@@ -6,7 +6,7 @@
 
 ## 📋 Funcionalidades Actuales
 - Gestión de usuarios (registro, autenticación y permisos).
-- Configuración segura con autenticación basada en JWT.
+- Configuración segura con autenticación de usuarios.
 - Integración con bases de datos MySQL.
 
 ---
