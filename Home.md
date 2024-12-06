@@ -9,6 +9,7 @@ Esta Wiki proporciona toda la documentación necesaria para entender, instalar y
 - [Configuración](Configuración)
 - [Contribuir](Contribuir)
 - [Roadmap](Roadmap)
+- [Readme.md](Readme.md)
 
 ---
 
