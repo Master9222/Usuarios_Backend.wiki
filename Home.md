@@ -6,10 +6,9 @@ Esta Wiki proporciona toda la documentación necesaria para entender, instalar y
 - [Introducción](#introducción)
 - [Instalación](Instalación)
 - [Uso](Uso)
-- [API Documentation](API-Documentation)
-- [Arquitectura](Arquitectura)
+- [Configuración](Configuración)
 - [Contribuir](Contribuir)
-- [FAQ](FAQ)
+- [Roadmap](Roadmap)
 
 ---
 
